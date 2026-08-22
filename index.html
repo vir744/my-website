@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nav">
+
+        <div class="logo"> MY <span>PORTFOLIO</span></div>
+        <button class="menu-btn" id="menutoggle" aria-label="togglemenu">☰</button>
+
+        <nav class="site-nav" id="sitenav">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+          <a href="resume.pdf" target="_blank" class="resume-btn">Resume</a>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙 Dark</button>
+
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- SECTION 1: ABOUT (Bento Grid Hero Overview) -->
+         <section id="about" class="hero-container bento-grid" aria-label="About Me Overview">
+            <article class="bento-card card-main">
+                <div class="profile-header">
+                    <img src="image/img.jpg" alt="Akshaykumar Vaghela" class="profile-img">
+                    <div class="profile-intro">
+                        <div class="status-badge">
+                            <span class="pulse-dot"></span> Available for Web Dev Projects
+                        </div>
+                        <h1>Hi, I'm <span class="highlight">Akshaykumar Vaghela</span></h1>
+                    </div>
+                </div>
+                <p class="bio-text">
+                    Frontend Web Developer. I build responsive, high-performance web applications with modern frontend designs
+                </p>
+                <div class="hero-actions">
+                      <a href="#projects" class="btn btn-primary">View Projects</a>
+                     <a href="#contact" class="btn btn-secondary">Contact Me</a>
+               </div>
+            </article>
+
+               <!-- Card 2: Core Focus -->
+            <article class="bento-card card-stat">
+                <h3>Frontend</h3>
+                <p class="stat-desc">Building modern UIs, responsive layouts, and robust SQL databases.</p>
+
+            </article>
+
+            <!-- Card 3: Quick Stack -->
+
+            <article class="bento-card card-skills">
+
+                <h3>Teck Stage</h3>
+                <div class="skills-tags">
+
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Figma</span>
+                    <span>JavaScript</span>
+                    <span>Git & GitHub</span>
+
+                </div>
+            </article>
+            <!-- Card 4: Web Dev Standard -->
+             <article class="bento-card card-feature">
+                <h3>Clean & Responsive UI</h3>
+                <p>Focused on writing accessible, fast, and SEO-friendly web components.</p>
+             </article>
+         </section>
+
+         <!-- SECTION 2: SKILLS & TOOLS -->
+          <section class="skills-section" id="skills" aria-label="skills and tools">
+
+            <div class="container">
+                <h2 class="section-title">technical <span class="highlight">SKILLS</span></h2>
+                <div class="skill-grid">
+                    <article class="skill-card">
+                        <h3>Frontend Development</h3>
+                        <ul>
+                            <li>HTML5 & Modern CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Responsive Design & Flexbox/Grid</li>
+                        </ul>
+                    </article>
+                    <!--tools and practice-->
+                    <article class="skill-card">
+                        <h3>Development Tools</h3>
+                        <ul>
+                           <li>Git & GitHub (Version Control)</li>
+                            <li>VS Code & DevTools</li>
+                            <li>Performance & SEO Basics</li>
+                            <li>Clean Code & Accessibility (a11y)</li>
+                       </ul>
+                    </article>
+                </div>
+            </div>
+          </section>
+         <!-- SECTION 3: PROJECTS -->
+<section id="projects" class="projects-section" aria-label="Featured Projects">
+  <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+  
+  <div class="projects-grid">
+    
+    <!-- Project 1 -->
+    <article class="project-card">
+      <div class="project-info">
+        <h3>SaaS Management Platform</h3>
+        <p>Designed and developed a responsive SaaS platform with a modern user interface, interactive dashboard, subscription-based features, and user-focused workflows.</p>
+        <div class="project-tech">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>SaaS</span>
+        </div>
+        <a href="https://vir744.github.io/" class="project-link">View Project &rarr;</a>
+      </div>
+    </article>
+
+    <!-- Project 2 (Duplicate to test Grid) -->
+    <article class="project-card">
+      <div class="project-info">
+        <h3>E-Commerce Dashboard</h3>
+        <p>Built a comprehensive analytics dashboard featuring real-time data visualization, order tracking, and product management features.</p>
+        <div class="project-tech">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <a href="#" class="project-link">View Project &rarr;</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- SECTION 4: CONTACT & FOOTER -->
+
+<section class="contact" id="contact" aria-label="contact information">
+    <div class="container">
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        <p class="contact-subtitle">Have a project in mind or want to collaborate? Feel free to reach out!</p>
+        <div class="contact-wrapper">
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name"> Name</label>
+                    <input type="text" id="name" name="Name" placeholder="enter your name here" required>
+                </div>
+                <div class="form-group">
+                    <label for="email"> Email</label>
+                    <input type="email" id="email"  name="email" placeholder="enter your email here" required>
+                </div>
+                <div class="form-group">
+                    <label for="message"> message</label>
+                    <textarea name="message" id="message" rows="5" placeholder="enter your message"></textarea>
+                    <button class="btn-primary" type="submit"> send message</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+    <div class="container footer-content">
+    <p>&copy; 2026 Akshaykumar Vaghela. All rights reserved.</p>
+    <div class="social-links">
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
